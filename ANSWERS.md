@@ -14,7 +14,7 @@ P4: A, Option turns red only. Actually, it turns red and green on the correct an
 P5: A, because it focuses the current. Actually: Next appears bus is not focused and shows an error in the console because nextRef.current is null beforehand.
 P6: B, because Timer tag is only in the 'active' case. Actually: When the quiz finishes it goes 'finish' case proceeding to the next jsx without the timer.
 P7: B, because the interval is not cleared. Actually: Because of the StrictMode double invoke, the first invoke is kept in the progam making it tick twice.
-P8:
+P8: B, because they have their own state. Actually: Each call to useLocalStorage runs its own useState meaning it can create its own state.
 P9:
 P10:
 
