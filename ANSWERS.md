@@ -10,7 +10,7 @@ a wrong prediction with a correct explanation of what really happened still earn
 P1: B, because it doesnt have prevent default. Actually: StrictMode in React intentionally double-invokes certain functions during development to help you catch bugs early.
 P2: B, because there is no question.json existing. Actually: The file doesnt exist which causes to throw an error
 P3: D, because of the default fallback of quizReducer.js showing a message. Actually: The page goes blank and the console shows an error because of the throw error.
-P4:
+P4: A, Option turns red only. Actually, it turns red and green on the correct answer and gray on the others because it rerenders the whole questions after a click.
 P5:
 P6:
 P7:
