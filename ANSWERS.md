@@ -24,5 +24,5 @@ For each bug: what you saw, why it happened, and how you fixed it.
 Bug 1: The onlick in PlayerCard calls the function immediately even if its not clicked.
 Bug 2: NameField is inside the PlayerCard so every change rerenders the PlayerCard making you click every input.
 Bug 3: It was not an updater function
-Bug 4:
+Bug 4: badges.push(...) edits the old array instead of making a new one
 Bug 5:
