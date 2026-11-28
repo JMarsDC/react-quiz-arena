@@ -12,8 +12,8 @@ P2: B, because there is no question.json existing. Actually: The file doesnt exi
 P3: D, because of the default fallback of quizReducer.js showing a message. Actually: The page goes blank and the console shows an error because of the throw error.
 P4: A, Option turns red only. Actually, it turns red and green on the correct answer and gray on the others because it rerenders the whole questions after a click.
 P5: A, because it focuses the current. Actually: Next appears bus is not focused and shows an error in the console because nextRef.current is null beforehand.
-P6:
-P7:
+P6: B, because Timer tag is only in the 'active' case. Actually: When the quiz finishes it goes 'finish' case proceeding to the next jsx without the timer.
+P7: B, because the interval is not cleared. Actually: Because of the StrictMode double invoke, the first invoke is kept in the progam making it tick twice.
 P8:
 P9:
 P10:
