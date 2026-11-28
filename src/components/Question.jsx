@@ -8,7 +8,7 @@ function optionClass(i, answer, correct) {
   return 'border-stone-200 opacity-50'
 }
 
-function Question({ question, answer, isLast, dispatch }) {
+function Question({ question, answer, isLast, dispatch, hidden = [], fiftyUsed = false }) {
   const nextRef = useRef(null)
  
   useEffect(() => {
@@ -18,7 +18,7 @@ function Question({ question, answer, isLast, dispatch }) {
   useEffect(() => {
     function handleKey(e) {
       const n = Number(e.key)
-      if (answer === null && n >= 1 && n <= 4) {
+      if (answer === null && n >= 1 && n <= 4 && !hidden.includes(n-1)) {
         dispatch({ type: 'answer', option: n - 1 })
       }
     }
@@ -33,10 +33,23 @@ function Question({ question, answer, isLast, dispatch }) {
       <p className="mb-1 text-sm font-semibold uppercase tracking-wide text-[#8B1C2C]">
         {question.topic}
       </p>
+
+        {answer === null && !fiftyUsed && (
+          <button
+            type="button"
+            onClick={() => dispatch({ type: 'fifty' })}
+            className="cursor-pointer rounded-md border border-[#8B1C2C] px-3 py-1 text-xs font-semibold text-[#8B1C2C] hover:bg-[#8B1C2C] hover:text-white"
+          >
+            50/50
+          </button>
+        )}
+
       <h2 className="mb-5 text-xl font-semibold">{question.question}</h2>
       <div className="flex flex-col gap-3">
-        {question.options.map((option, i) => (
-          <button
+        {question.options.map((option, i) => {
+          if (hidden.includes(i)) return null
+
+          return(<button
             key={option}
             type="button"
             disabled={answer !== null}
@@ -49,7 +62,8 @@ function Question({ question, answer, isLast, dispatch }) {
           <span className="mr-2 font-bold text-stone-400">{i + 1}.</span>
             {option}
           </button>
-        ))}
+          )
+          })}
       </div>
       {answer !== null && (
         <button
