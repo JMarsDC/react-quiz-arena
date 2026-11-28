@@ -22,7 +22,7 @@ P10: B, becuse difficulty shouldnt is null. Actually: createContext stores null 
 For each bug: what you saw, why it happened, and how you fixed it.
 
 Bug 1: The onlick in PlayerCard calls the function immediately even if its not clicked.
-Bug 2:
+Bug 2: NameField is inside the PlayerCard so every change rerenders the PlayerCard making you click every input.
 Bug 3:
 Bug 4:
 Bug 5:
