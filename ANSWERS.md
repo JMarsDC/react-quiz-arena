@@ -15,7 +15,7 @@ P5: A, because it focuses the current. Actually: Next appears bus is not focused
 P6: B, because Timer tag is only in the 'active' case. Actually: When the quiz finishes it goes 'finish' case proceeding to the next jsx without the timer.
 P7: B, because the interval is not cleared. Actually: Because of the StrictMode double invoke, the first invoke is kept in the progam making it tick twice.
 P8: B, because they have their own state. Actually: Each call to useLocalStorage runs its own useState meaning it can create its own state.
-P9:
+P9: C, six because of its change state per letter. Actually: Every press change FinishScreen renders again and because of StrictMode it doubles making it 6.
 P10:
 
 ## Part C · Bug hunt
