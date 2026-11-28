@@ -53,15 +53,15 @@ function PlayerCard() {
           Earn a badge
         </button>
       </div>
-      {badges.length && (
-        <ul className="mt-3 flex flex-wrap gap-2">
-          {badges.map((b) => (
-            <li key={b} className="rounded-full bg-white px-3 py-1 text-sm">
-              ⭐ {b}
-            </li>
-          ))}
-        </ul>
-      )}
+  {badges.length > 0 && (
+  <ul className="mt-3 flex flex-wrap gap-2">
+    {badges.map((b) => (
+      <li key={b} className="rounded-full bg-white px-3 py-1 text-sm">
+        ⭐ {b}
+      </li>
+    ))}
+  </ul>
+)}
     </section>
   )
 }

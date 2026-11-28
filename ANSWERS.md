@@ -25,4 +25,4 @@ Bug 1: The onlick in PlayerCard calls the function immediately even if its not c
 Bug 2: NameField is inside the PlayerCard so every change rerenders the PlayerCard making you click every input.
 Bug 3: It was not an updater function
 Bug 4: badges.push(...) edits the old array instead of making a new one
-Bug 5:
+Bug 5: Change {badges.length && (...)} to {badges.length > 0 && (...)}—when badges.length is 0, 0 && ... renders 0 on screen instead of nothing.
