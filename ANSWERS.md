@@ -7,8 +7,8 @@ GitHub username:
 Write each answer BEFORE you run the code. Do not change an answer after you run it:
 a wrong prediction with a correct explanation of what really happened still earns 1 point.
 
-P1:
-P2:
+P1: B, because it doesnt have prevent default. Actually: StrictMode in React intentionally double-invokes certain functions during development to help you catch bugs early.
+P2: B, because there is no question.json existing. Actually: The file doesnt exist which causes to throw an error
 P3:
 P4:
 P5:
