@@ -16,7 +16,7 @@ P6: B, because Timer tag is only in the 'active' case. Actually: When the quiz f
 P7: B, because the interval is not cleared. Actually: Because of the StrictMode double invoke, the first invoke is kept in the progam making it tick twice.
 P8: B, because they have their own state. Actually: Each call to useLocalStorage runs its own useState meaning it can create its own state.
 P9: C, six because of its change state per letter. Actually: Every press change FinishScreen renders again and because of StrictMode it doubles making it 6.
-P10:
+P10: B, becuse difficulty shouldnt is null. Actually: createContext stores null and returns that value making difficulty null.
 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
